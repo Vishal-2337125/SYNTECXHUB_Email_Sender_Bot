@@ -27,7 +27,7 @@ def get_content():
     attach_in = input("Drag file here (or Enter to skip): ").strip().replace('"', '').replace("'", "")
     subject = input("Subject: ").strip() or "No Subject"
     print("\nType your message below.")
-    print("To finish: Press Enter, then Ctrl+Z (Windows) or Ctrl+D (Mac)")
+    print("To finish: Press  Ctrl+Z (Windows) or Ctrl+D (Mac) , then Enter")
     print("-" * 40)
     body = sys.stdin.read()
     return attach_in, subject, body
