@@ -12,7 +12,7 @@ Open your terminal or command prompt and navigate to your folder. Type: python E
 
 Step 2: Choose Your Audience
 The bot will ask if you want to send to Everyone or Specific People.
-If you choose specific people, type their names exactly as they appear in the CSV, separated by a comma (e.g., Vishal, Amit).
+If you choose specific people, type their names exactly as they appear in the CSV, separated by a comma (e.g., Ram, Shyam).
 
 Step 3: Add an Attachment
 The bot will ask you to "Drag file here."
