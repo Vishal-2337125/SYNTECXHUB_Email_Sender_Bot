@@ -1,0 +1,40 @@
+SYNTECXHUB Bot: User Guide
+Welcome! This guide will show you how to use the Email Sender Bot to send personalized messages and attachments to your contact list.
+
+🛠️ Before You Start
+Open receipents.csv: Add the names and email addresses of your contacts.
+     Tip: Ensure the columns are named name and email.
+Open Sender_detail.py: Make sure your Gmail address and 16-character App Password are entered correctly inside the quotes.
+----------------------------------------------------------------
+🚀 How to Run a Campaign
+Step 1: Open the Bot
+Open your terminal or command prompt and navigate to your folder. Type: python Email_Sender_Bot.py
+
+Step 2: Choose Your Audience
+The bot will ask if you want to send to Everyone or Specific People.
+If you choose specific people, type their names exactly as they appear in the CSV, separated by a comma (e.g., Vishal, Amit).
+
+Step 3: Add an Attachment
+The bot will ask you to "Drag file here."
+Simply find your PDF or Image on your computer, drag it into the terminal window, and press Enter.
+If you don't want to send a file, just press Enter to skip.
+
+Step 4: Write Your Message
+    Subject: Type your subject line and press Enter.
+
+    Message Body: Type your message.
+    Pro Tip: Use the word [name] anywhere in your message (e.g., "Hi [name], please see the report"). The bot will automatically change it to the person's real name.
+
+    To Finish: Once you are done typing, press Enter, then:
+    Windows: Press Ctrl + Z and then Enter.
+    Mac/Linux: Press Ctrl + D.
+----------------------------------------------------------------
+🛡️ Safety & Reliability Features
+The 2-Second Rule: The bot pauses for 2 seconds after every email. This is normal! It prevents Google from thinking you are a spam bot.
+Automatic Retries: If the bot hits a network glitch, it will automatically wait 5 seconds and try again. It will do this 3 times before moving to the next person.
+History Log: Every email sent is recorded in bot_history.log. If you ever forget if you sent an email, check this file.
+----------------------------------------------------------------
+❌ Troubleshooting
+"No such file" error: Make sure you used the cd command to enter the folder where the script is saved.
+"Authentication Failed": Your App Password might be wrong or expired. Generate a new one in your Google Account settings.
+Unicode/Emoji Error: We have fixed this by using "Standard Text" only. Avoid using emojis in the terminal to keep things clean.
